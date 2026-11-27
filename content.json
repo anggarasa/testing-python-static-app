@@ -1,0 +1,9 @@
+{
+  "title": "Python 3.13 Static Site Generator",
+  "subtitle": "Dibangun menggunakan Python stdlib via builder DOCKERFILE GarraCode Cloud.",
+  "items": [
+    "Zero pip dependencies (build cepat & deterministik)",
+    "Output bersih ke /app/out/index.html tanpa symlink",
+    "Berjalan pada mode STATIC dengan builder DOCKERFILE"
+  ]
+}
