@@ -1,9 +1,22 @@
 {
-  "title": "Python 3.13 Static Site Generator",
-  "subtitle": "Dibangun menggunakan Python stdlib via builder DOCKERFILE GarraCode Cloud.",
-  "items": [
-    "Zero pip dependencies (build cepat & deterministik)",
-    "Output bersih ke /app/out/index.html tanpa symlink",
-    "Berjalan pada mode STATIC dengan builder DOCKERFILE"
+  "brand": "NalarData Labs",
+  "tagline": "Data Warehouse, Demand Forecasting & Automasi AI Enterprise",
+  "subtitle": "Mengubah data ERP & POS yang tersebar menjadi pipeline analitik real-time dan model prediksi akurat.",
+  "pillars": [
+    {
+      "code": "01 · LAKEHOUSE",
+      "title": "Modern ETL & DuckDB/Postgres Pipeline",
+      "desc": "Sinkronisasi data lintas cabang otomatis tiap 5 menit dengan audit schema."
+    },
+    {
+      "code": "02 · FORECASTING",
+      "title": "Prediksi Stok & Demand Harian",
+      "desc": "Menekan overstock gudang hingga 24% melalui model time-series Python."
+    },
+    {
+      "code": "03 · COPILOT BI",
+      "title": "Executive KPI Alerting",
+      "desc": "Anomali margin dan cashflow terkirim otomatis ke Slack/WhatsApp tim finance."
+    }
   ]
 }
